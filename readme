@@ -1,0 +1,16 @@
+1) Credenciales de w.
+  - Eliminar los usuarios de github 
+
+ 2) abrir carpeta de trabajo.
+  - donde se este desarrollando el trabajo actualmente. 
+   postdata: si coloco mal el nombre no me califican.
+
+3) Quitar la cuenta de otra persona en donde sale el muñequito  
+
+4) Abrir terminal y correr los siguientes comandos:
+  git config --global user.name "PasichanaAnderson"
+  git config --global user.email anderrojas2004@gmail.com
+
+5) Subir siempre los cambios que acabo de ejecutarr en la ultima version estable
+
+6) se termino el proceso
